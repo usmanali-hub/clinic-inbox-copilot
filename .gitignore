@@ -3,7 +3,7 @@
 .env.*
 !.env.example
 
-# Virtual environments
+# Virtual environments (.venv stays ignored; uv.lock, pyproject.toml, and .python-version are committed)
 .venv/
 venv/
 
