@@ -1,0 +1,6 @@
+# Web framework for building the REST API and /health endpoint
+fastapi==0.165.2
+# Lightweight ASGI server to run the FastAPI application locally
+uvicorn==0.55.0
+# Loads environment variables from the local .env file
+python-dotenv==1.2.4
